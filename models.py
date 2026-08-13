@@ -11,7 +11,7 @@ import datetime
 import random
 from typing import Optional, Any, Literal
 
-from exception import BookingError  # Fixed: exception -> exceptions
+from exception import BookingError  # Fixed: exception -> exception
 
 
 # ==============================================================================
